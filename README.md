@@ -1,0 +1,22 @@
+# PairFit プロジェクト
+
+カップル2人で「歩く・痩せる」を続ける iPhone 専用アプリ「PairFit」の、要件定義・仕様・プロジェクト管理用リポジトリです。
+
+## このリポジトリの役割
+
+- 要件定義書と UI/UX 画面一覧定義書を保管する
+- 仕様の確認やプロジェクト管理の資料をまとめる
+
+## ドキュメント一覧
+
+| ファイル | 内容 |
+| --- | --- |
+| [docs/要件定義書_PairFit.pdf](docs/要件定義書_PairFit.pdf) | 要件定義書の PDF（全7枚、2026.12.27） |
+| [docs/要件定義書.md](docs/要件定義書.md) | 要件定義書の Markdown 版 |
+| [docs/UIUX画面一覧定義書_PairFit.pdf](docs/UIUX画面一覧定義書_PairFit.pdf) | UI/UX 画面一覧定義書の PDF（全15枚、2026.12.28） |
+| [docs/UIUX画面一覧定義書.md](docs/UIUX画面一覧定義書.md) | UI/UX 画面一覧定義書の Markdown 版 |
+
+## スライド原本
+
+- [要件定義書（Google スライド）](https://docs.google.com/presentation/d/1jRQiPlcYQ4MPRkJ-WSHM7T6jrLYKQF8vwlMEQ-Ddiuc/edit)
+- [UI/UX 画面一覧定義書（Google スライド）](https://docs.google.com/presentation/d/1kYKJpnKB3zXPwSBtrtZMgyNEg7KNEuuJA8YKzrb-LS4/edit)
