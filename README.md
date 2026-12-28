@@ -11,7 +11,7 @@
 
 | ファイル | 内容 |
 | --- | --- |
-| [docs/要件定義書_PairFit.pdf](docs/要件定義書_PairFit.pdf) | 要件定義書の PDF（全7枚、2026.12.27） |
+| [docs/要件定義書_PairFit.pdf](docs/要件定義書_PairFit.pdf) | 要件定義書の PDF（全5枚、2026.12.28） |
 | [docs/要件定義書.md](docs/要件定義書.md) | 要件定義書の Markdown 版 |
 | [docs/UIUX画面一覧定義書_PairFit.pdf](docs/UIUX画面一覧定義書_PairFit.pdf) | UI/UX 画面一覧定義書の PDF（全15枚、2026.12.28） |
 | [docs/UIUX画面一覧定義書.md](docs/UIUX画面一覧定義書.md) | UI/UX 画面一覧定義書の Markdown 版 |
