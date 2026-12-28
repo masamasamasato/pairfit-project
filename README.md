@@ -23,3 +23,12 @@
 - [要件定義書（Google スライド）](https://docs.google.com/presentation/d/1jRQiPlcYQ4MPRkJ-WSHM7T6jrLYKQF8vwlMEQ-Ddiuc/edit)
 - [UI/UX 画面一覧定義書（Google スライド）](https://docs.google.com/presentation/d/1kYKJpnKB3zXPwSBtrtZMgyNEg7KNEuuJA8YKzrb-LS4/edit)
 - [アーキテクチャ構成書（Google スライド）](https://docs.google.com/presentation/d/1Asur-HsTl-c0Wk7SqE-JgerClNF8PALe9hDEGZSnWwY/edit)
+
+## 関連リポジトリ
+
+| リポジトリ | 役割 |
+| --- | --- |
+| [pairfit-project](https://github.com/masamasamasato/pairfit-project) | プロジェクト管理・設計3資料 |
+| [pairfit-swagger](https://github.com/masamasamasato/pairfit-swagger) | API 仕様の正本（`openapi/openapi.yaml`）・API Gateway モック・Swagger UI |
+| [pairfit-backend](https://github.com/masamasamasato/pairfit-backend) | AWS Lambda バックエンド（TypeScript / Node.js） |
+| [pairfit-ios](https://github.com/masamasamasato/pairfit-ios) | iPhone アプリ（Swift / SwiftUI） |
