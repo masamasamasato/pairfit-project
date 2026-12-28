@@ -4,7 +4,7 @@
 
 ## このリポジトリの役割
 
-- 要件定義書と UI/UX 画面一覧定義書を保管する
+- 要件定義書・UI/UX 画面一覧定義書・アーキテクチャ構成書を保管する
 - 仕様の確認やプロジェクト管理の資料をまとめる
 
 ## ドキュメント一覧
@@ -15,8 +15,11 @@
 | [docs/要件定義書.md](docs/要件定義書.md) | 要件定義書の Markdown 版 |
 | [docs/UIUX画面一覧定義書_PairFit.pdf](docs/UIUX画面一覧定義書_PairFit.pdf) | UI/UX 画面一覧定義書の PDF（全15枚、2026.12.28） |
 | [docs/UIUX画面一覧定義書.md](docs/UIUX画面一覧定義書.md) | UI/UX 画面一覧定義書の Markdown 版 |
+| [docs/アーキテクチャ構成書_PairFit.pdf](docs/アーキテクチャ構成書_PairFit.pdf) | アーキテクチャ構成書の PDF（全5枚、2026.12.28） |
+| [docs/アーキテクチャ構成書.md](docs/アーキテクチャ構成書.md) | アーキテクチャ構成書の Markdown 版 |
 
 ## スライド原本
 
 - [要件定義書（Google スライド）](https://docs.google.com/presentation/d/1jRQiPlcYQ4MPRkJ-WSHM7T6jrLYKQF8vwlMEQ-Ddiuc/edit)
 - [UI/UX 画面一覧定義書（Google スライド）](https://docs.google.com/presentation/d/1kYKJpnKB3zXPwSBtrtZMgyNEg7KNEuuJA8YKzrb-LS4/edit)
+- [アーキテクチャ構成書（Google スライド）](https://docs.google.com/presentation/d/1Asur-HsTl-c0Wk7SqE-JgerClNF8PALe9hDEGZSnWwY/edit)
